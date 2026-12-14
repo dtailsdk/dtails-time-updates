@@ -3,6 +3,19 @@
     <channel>
         <title>dtails time</title>
         <item>
+            <title>0.1.3</title>
+            <pubDate>Mon, 14 Dec 2026 13:19:40 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/dtailsdk/dtails-time-updates/releases/download/staging/dtails-time-staging-0.1.3-8.zip" length="60948348" type="application/octet-stream" sparkle:edSignature="JCplaUZpl/WmN2ICc6XblgJHLVAt9pAMFsp0PrFEdH7Ohh5XSN0sbYHqYxa9GRISGgz//dSgb9B0qBmSHuV7Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/dtailsdk/dtails-time-updates/releases/download/staging/dtails.time8-7.delta" sparkle:deltaFrom="7" length="138450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R6P+nFHOSTTbX/QDx9Tr90B6007YSyhPiQoUiW2CrWd2QABDFvOy0w06EAAfjm72iMaaJR2dw/bn+XCIc1PtBg=="/>
+                <enclosure url="https://github.com/dtailsdk/dtails-time-updates/releases/download/staging/dtails.time8-6.delta" sparkle:deltaFrom="6" length="142674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h61YJ9uJmdrAithImOfdIBYAVE9YAODCoEZPtBCwiMlG1cBWFmWvVF9kLULdyTl63UEHOaM/npdVTmZtUNjjCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.2</title>
             <pubDate>Sat, 12 Dec 2026 16:27:43 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
@@ -22,15 +35,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/dtailsdk/dtails-time-updates/releases/download/staging/dtails-time-staging-0.1.1-6.zip" length="60935247" type="application/octet-stream" sparkle:edSignature="i4oA1FGMGRcMulOWKQnGu3c8hpRo/y0wU1w/I+igGjw7SEcZiJGKf6NEu4K2Sj9icGPe6E1VUUIvKrmjmFn9Ag=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 04 Dec 2026 15:30:00 +0100</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/dtailsdk/dtails-time-updates/releases/download/staging/dtails-time-0.1.0-5.zip" length="60954607" type="application/octet-stream" sparkle:edSignature="q7T6+RUNQTUhrgA84dFScMuk0yiU1Haf2CXXzxludTKKRrjUdRWZv+qX2PqNzfyAizEeJ/So0x9U+YAjNCk4AA=="/>
         </item>
     </channel>
 </rss>
